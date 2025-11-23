@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Centered Large Heading Example</title>
+
+<style>
+    body {
+        background-color: #ffffff;
+        font-family: 'Times New Roman', Times, serif, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    .title {
+        font-size: 40px;
+        color: #000000; /* Set title color to black */
+        text-align: center; /* Center the title */
+        margin-top: 20px; /* Add some top margin */
+    }
+
+    .image-container {
+        display: flex; /* 使用 flexbox 布局 */
+        justify-content: center; /* 水平居中 */
+        align-items: center; /* 垂直居中 */
+        height: 100vh; /* 设置容器高度为视口高度 */
+    }
+
+    .photo-container {
+        display: flex; /* 使用 flexbox 布局 */
+        flex-wrap: wrap; /* 允许图片换行 */
+        justify-content: center; /* 水平居中 */
+        align-items: center; /* 垂直居中 */
+        gap: 50px; /* 设置图片之间的间距 */
+    }
+
+    .photo {
+        width: 300px; /* 设置图片宽度 */
+        height: 300px; /* 设置图片高度 */
+    }
+
+    footer {
+        width: 100%; /* 使页脚宽度与视口宽度一致 */
+        background-color: #EEE0DD; /* 设置页脚的背景颜色 */
+        padding: 20px; /* 设置页脚的内边距 */
+        text-align: center; /* 将内容居中 */
+        padding: 50px 0;
+    }
+</style>
+    <style>
+        .image-container {
+            margin-bottom: 60px; /* 设置图片之间的垂直间距 */
+        }
+
+        .image-container img {
+            max-width: 100%; /* 确保图片不会超出其容器的宽度 */
+            height: auto; /* 让图片按比例缩放 */
+        }
+    </style>
+</head>
+<body>
+
+<div class="title">Thlorian's Store</div>
+
+    <div class="image-container">
+        <div class="photo-container">
+        <img src="cap.jpg" alt="" class="photo" width="300" height="300">
+        <img src="xiongzhen.jpg" alt="" class="photo" width="300" height="300">
+            <a href="hanghaitu.html">
+                <img src="hanghaitu.jpg" alt="Click to go to another page" width="300" height="300"></a>
+    </div>
+
+</div>
+
+<footer>
+    <p>Copyright © Thlorian @798200</p>
+</footer>
+
+</body>
+</html>
